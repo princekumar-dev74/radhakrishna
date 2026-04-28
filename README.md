@@ -1,7 +1,6 @@
  
 # How to run
 --- 
-
 ## 📦 Setup (Super Easy)
 
 ### 1️⃣ Install Python (if not installed)
